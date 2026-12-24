@@ -109,6 +109,7 @@ Quando a etiqueta tem código de barras, o sistema usa o formato configurado no 
 | Estoque | Regras gerais de estoque |
 | Separação | Parâmetros do processo de separação |
 | Emissão Fiscal | Configurações para NF-e e NFC-e |
+| Login | Preferências da tela de acesso do sistema |
 
 ### Empresas
 
@@ -398,6 +399,32 @@ A tela de **Natureza de Operação** organiza as configurações fiscais por aba
 ### Notificações do usuário
 
 Em **Configurações da conta**, no menu do usuário, a aba **Notificações** lista os tipos de notificação com a descrição de cada um. Desligue os tipos que não quer receber no sino. As notificações urgentes chegam sempre, mesmo de um tipo desligado. Veja mais em [Notificações](../notificacoes/notificacoes/).
+
+### Login
+
+Em **Preferências › Login**, o sistema reúne as configurações da tela de acesso e a integração com login social.
+
+| Configuração | Descrição |
+|-------------|-----------|
+| Aparência da tela de login | Define o layout, as cores e a prévia visual da tela de acesso |
+| Login com Google | Exibe o botão **Continuar com Google** quando o Google está configurado para o ambiente |
+
+#### Aparência da tela de login
+
+A seção de aparência mostra uma prévia da tela de login com os campos de acesso e o visual definido nas configurações de interface.
+
+Quando o login com Google está configurado para o ambiente, a prévia exibe o botão **Continuar com Google** e o texto **ou com e-mail**. Quando essa integração não está configurada, a prévia mostra apenas os campos de acesso por e-mail e senha.
+
+#### Contas conectadas
+
+Na área de **Contas conectadas**, o usuário vê a integração com Google quando ela está disponível no ambiente.
+
+| Situação | Descrição |
+|----------|-----------|
+| Conta conectada | Exibe a conta Google vinculada e o botão **Desconectar** |
+| Conta não conectada | Exibe o botão **Continuar com Google** para vincular a conta, quando a integração está disponível |
+
+O acesso via Google fica disponível somente quando o provedor está configurado no ambiente.
 
 ## Acesso por permissão
 
